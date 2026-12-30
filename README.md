@@ -1,18 +1,22 @@
-# PlayGround
+# Ironvale
 
-<!-- omgithub:readme:start -->
-## 🚀 Build, play, and remix with OMGithub
+A complete, self-contained medieval top-down RPG.
 
-**Created using [OMGithub.com](https://go.ondev.store/).**
+## Play
 
-[![OMGithub](https://img.shields.io/badge/OMGithub-Open%20project-orange?style=for-the-badge)](https://go.ondev.store/vampirevloodlust-vampireking/PlayGround)
-[![GitHub](https://img.shields.io/badge/GitHub-Source-181717?logo=github&style=for-the-badge)](https://github.com/vampirevloodlust-vampireking/PlayGround)
+Open `index.html` in a browser, or start a static server:
 
-- 🎮 [Open the project](https://go.ondev.store/vampirevloodlust-vampireking/PlayGround).
-- ✨ [Remix this project](https://go.ondev.store/vampirevloodlust-vampireking/PlayGround?remix=1).
-- 💻 [Explore the source](https://github.com/vampirevloodlust-vampireking/PlayGround).
-- 🛠️ [Check build runs](https://github.com/vampirevloodlust-vampireking/PlayGround/actions).
-- 🐛 [Report an issue](https://github.com/vampirevloodlust-vampireking/PlayGround/issues).
-- 👤 [Explore the creator's projects](https://go.ondev.store/vampirevloodlust-vampireking).
-- 🌍 [Create with OMGithub](https://go.ondev.store/).
-<!-- omgithub:readme:end -->
+```sh
+python3 -m http.server 4173
+```
+
+Then visit `http://localhost:4173`.
+
+## Controls
+
+- **WASD / Arrow keys** — Move
+- **Space** — Attack
+- **E** — Pick up nearby loot
+- **I** — Open inventory
+
+Defeat monsters for gold and loot. Weapons and armor can be equipped, and each equipped weapon gains XP from combat and levels independently.
